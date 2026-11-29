@@ -40,7 +40,7 @@ export const objects: Obj[] = [
     <path d="M17 59H87M11 76H81M45 42 29 94M69 42 53 94" stroke="#8FB3D1" strokeWidth="2" />
   </>) },
   { id: 'laser', caption: 'IPG Photonics', title: `IPG Photonics`, text: `Business Analytics Intern, Jun–Dec 2025, in Marlborough, MA, at a laser manufacturer. I interviewed staff to write standard operating procedures and validated production-time data for a company audit.`, depth: 0.8, x: 88, y: 28, mx: 50, my: 22, rot: -8, size: 1.15, mobile: true, art: (<>
-    <text x="60" y="70" textAnchor="middle" fontSize="58" fontWeight="800" fill="#FFFFFF" style={{ fontFamily: 'var(--sans)', letterSpacing: '-0.02em' }}>IPG</text>
+    <text x="60" y="70" textAnchor="middle" fontSize="58" fontWeight="800" fill="#FFFFFF" style={{ fontFamily: 'var(--sans)', letterSpacing: '-0.02em' }}>I.P.G</text>
     <text x="60" y="96" textAnchor="middle" fontSize="22" fontWeight="600" fill="#FFFFFF" style={{ fontFamily: 'var(--sans)', letterSpacing: '0.03em' }}>photonics</text>
   </>) },
   { id: 'ticker', caption: 'Bloomberg Market Concepts', title: `Bloomberg Market Concepts`, text: `A self-paced course built on the Bloomberg Terminal covering economic indicators, currencies, fixed income, and equities, and how each one moves markets.`, depth: 0.65, x: 91, y: 52, mx: 86, my: 80, rot: 7, size: 1.05, mobile: true, art: (<>
