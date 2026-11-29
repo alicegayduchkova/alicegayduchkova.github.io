@@ -22,12 +22,6 @@ export const objects: Obj[] = [
     <rect x="22" y="14" width="76" height="14" rx="5" fill="#EDE7E4" {...edge} /><rect x="22" y="94" width="76" height="14" rx="5" fill="#EDE7E4" {...edge} />
     <path d="M34 40H86M34 54H86M34 68H86M34 82H86" {...line} />
   </>) },
-  { id: 'scissors', caption: 'Also sewing', title: `More sewing`, text: `Scissors to go with the thread. I love to sew, and it's one of the things I make time for outside of work and class.`, depth: 0.75, x: 15, y: 64, mx: 0, my: 0, rot: -28, size: 1, art: (<>
-    <path d="M60 64 30 14M60 64 90 14" stroke={P} strokeWidth="14" strokeLinecap="round" />
-    <path d="M60 64 30 14M60 64 90 14" stroke="#B9B3B0" strokeWidth="6" strokeLinecap="round" />
-    <circle cx="42" cy="92" r="14" fill="none" stroke={P} strokeWidth="12" /><circle cx="42" cy="92" r="14" fill="none" stroke="#E7B8AE" strokeWidth="6" />
-    <circle cx="78" cy="92" r="14" fill="none" stroke={P} strokeWidth="12" /><circle cx="78" cy="92" r="14" fill="none" stroke="#E7B8AE" strokeWidth="6" />
-  </>) },
   { id: 'dumbbell', caption: 'Working out', title: `Working out`, text: `Working out is the other thing I make time for outside of work and class, along with sewing and spending time with friends.`, depth: 0.5, x: 8, y: 52, mx: 14, my: 80, rot: 20, size: 1.1, mobile: true, art: (<>
     <rect x="36" y="52" width="48" height="16" fill="#B9B3B0" {...edge} />
     <rect x="16" y="34" width="20" height="52" rx="5" fill={INK} {...edge} /><rect x="84" y="34" width="20" height="52" rx="5" fill={INK} {...edge} />
@@ -37,15 +31,17 @@ export const objects: Obj[] = [
     <path d="M18 18H102V78L90 100H18Z" fill="#F2D77E" {...edge} />
     <path d="M30 38H88M30 52H80M30 66H70" {...line} /><rect x="30" y="76" width="16" height="10" fill="none" stroke={INK} strokeWidth="2" />
   </>) },
-  { id: 'solar', caption: 'Sunrun, 2024', title: `Sunrun, summer 2024`, text: `The first of my four jobs: solar panel sales assistant in Worcester, MA. I explained solar products, pricing, and installation processes so customers understood their options, and prepared proposals and quotes.`, depth: 1.0, x: 79, y: 14, mx: 75, my: 9, rot: 10, size: 1.15, mobile: true, art: (<>
-    <path d="M22 98 34 22H98L86 98Z" fill="#2F4A63" {...edge} />
-    <path d="M28 60H92M63 22 55 98M44 22 38 98M82 22 72 98" stroke="#8FB3D1" strokeWidth="2" />
+  { id: 'solar', caption: 'Sunrun, 2024', title: `Sunrun, summer 2024`, text: `The first of my four jobs: solar panel sales assistant in Worcester, MA. I explained solar products, pricing, and installation processes so customers understood their options, and prepared proposals and quotes.`, depth: 1.0, x: 79, y: 14, mx: 69, my: 10, rot: 10, size: 1.15, mobile: true, art: (<>
+    <circle cx="88" cy="30" r="17" fill="#F2D77E" {...edge} />
+    <path d="M88 2V6M112 30H117M106 12 110 8M70 12 66 8M106 48 110 52" stroke="#F2D77E" strokeWidth="5" strokeLinecap="round" />
+    <path d="M52 92V108M36 110H68" stroke={P} strokeWidth="11" strokeLinecap="round" />
+    <path d="M52 92V108M36 110H68" stroke="#B9B3B0" strokeWidth="5" strokeLinecap="round" />
+    <path d="M6 94 22 42H92L76 94Z" fill="#2F4A63" {...edge} />
+    <path d="M17 59H87M11 76H81M45 42 29 94M69 42 53 94" stroke="#8FB3D1" strokeWidth="2" />
   </>) },
-  { id: 'laser', caption: 'IPG Photonics', title: `IPG Photonics`, text: `Business Analytics Intern, Jun–Dec 2025, in Marlborough, MA, at a laser manufacturer. I interviewed staff to write standard operating procedures and validated production-time data for a company audit.`, depth: 0.8, x: 88, y: 28, mx: 0, my: 0, rot: -8, size: 1.0, art: (<>
-    <rect x="14" y="40" width="56" height="40" rx="5" fill="#C9CFCC" {...edge} />
-    <rect x="70" y="52" width="14" height="16" fill={INK} {...edge} />
-    <path d="M84 60H112" stroke="#E7B8AE" strokeWidth="5" strokeLinecap="round" /><path d="M84 60H112" stroke="#fff" strokeWidth="1.5" />
-    <path d="M24 52H58M24 62H58M24 72H58" {...line} />
+  { id: 'laser', caption: 'IPG Photonics', title: `IPG Photonics`, text: `Business Analytics Intern, Jun–Dec 2025, in Marlborough, MA, at a laser manufacturer. I interviewed staff to write standard operating procedures and validated production-time data for a company audit.`, depth: 0.8, x: 88, y: 28, mx: 50, my: 22, rot: -8, size: 1.15, mobile: true, art: (<>
+    <text x="60" y="70" textAnchor="middle" fontSize="58" fontWeight="800" fill="#FFFFFF" style={{ fontFamily: 'var(--sans)', letterSpacing: '-0.02em' }}>I.P.G</text>
+    <text x="60" y="96" textAnchor="middle" fontSize="22" fontWeight="600" fill="#FFFFFF" style={{ fontFamily: 'var(--sans)', letterSpacing: '0.03em' }}>photonics</text>
   </>) },
   { id: 'ticker', caption: 'Bloomberg Market Concepts', title: `Bloomberg Market Concepts`, text: `A self-paced course built on the Bloomberg Terminal covering economic indicators, currencies, fixed income, and equities, and how each one moves markets.`, depth: 0.65, x: 91, y: 52, mx: 86, my: 80, rot: 7, size: 1.05, mobile: true, art: (<>
     <rect x="12" y="22" width="96" height="70" rx="4" fill={INK} {...edge} />
@@ -66,7 +62,7 @@ export const objects: Obj[] = [
     <path d="M60 106C34 74 28 62 28 46a32 32 0 0 1 64 0c0 16-6 28-32 60Z" fill="#E7B8AE" {...edge} />
     <circle cx="60" cy="46" r="12" fill={INK} />
   </>) },
-  { id: 'franklin', caption: 'Franklin Templeton / Putnam', title: `Franklin Templeton / Putnam Investments`, text: `Client Representative Intern since June 2026, in Andover, MA. I'm a first point of contact for financial advisors, shareholders, and beneficiaries on inbound calls. (Yes, that's Benjamin Franklin on their logo.)`, depth: 0.8, x: 40, y: 13.5, mx: 30, my: 22, rot: -4, size: 1.1, mobile: true, art: (<>
+  { id: 'franklin', caption: 'Franklin Templeton / Putnam', title: `Franklin Templeton / Putnam Investments`, text: `Client Representative Intern since June 2026, working remotely. I'm a first point of contact for financial advisors, shareholders, and beneficiaries on inbound calls. (Yes, that's Benjamin Franklin on their logo.)`, depth: 0.8, x: 40, y: 13.5, mx: 30, my: 22, rot: -4, size: 1.1, mobile: true, art: (<>
     {/* banknote-style medallion */}
     <ellipse cx="60" cy="60" rx="46" ry="54" fill="#F4EFE6" {...edge} />
     <ellipse cx="60" cy="60" rx="41" ry="49" fill="none" stroke="#C9BFAE" strokeWidth="2" />

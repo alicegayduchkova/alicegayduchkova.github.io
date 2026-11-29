@@ -54,7 +54,7 @@ export const jobs = {
         'Increased social media engagement by introducing short-form video content and interactive polls.',
         'Analyzed competitor brands to identify trends and gaps, informing content strategy and brand messaging.'],
       tags: ['Lead generation', 'Sales outreach', 'Short-form video', 'Interactive polls', 'Competitor analysis', 'Brand messaging'] },
-    { industry: 'Mutual funds', role: 'Client Representative Intern', org: 'Franklin Templeton / Putnam Investments', logo: logo('/logos/franklin-templeton.webp', 'Franklin Templeton Investments logo'), when: 'Jun 2026 \u2013 Present', where: 'Andover, MA',
+    { industry: 'Mutual funds', role: 'Client Representative Intern', org: 'Franklin Templeton / Putnam Investments', logo: logo('/logos/franklin-templeton.webp', 'Franklin Templeton Investments logo'), when: 'Jun 2026 \u2013 Present', where: 'Remote',
       bullets: [
         'Serve as a first point of contact for financial advisors, shareholders, and beneficiaries on inbound calls, building rapport and resolving mutual fund account questions in real time.',
         'Explain purchases, redemptions, exchanges, transfers, share classes, and fees in plain language, within a non-advisory role.',
@@ -116,26 +116,6 @@ export const school = {
     { name: 'Assumption University', full: 'Worcester, MA', role: 'NCAA Division II Swimming, 2024 – 2025. Transferred to UMass Lowell as a sophomore.',
       courses: 'Principles of Accounting I, Principles of Accounting II' },
   ],
-}
-
-export const timeline = {
-  title: 'Working while I study',
-  intro: 'Four roles since 2024, from solar sales support to mutual fund servicing, alongside school.',
-  tracks: { life: 'Life and school', career: 'Career' },
-  // Chronological. Track assignment is mine (copy.md lists them in one flat list).
-  items: [
-    { when: '2018', track: 'life', text: 'Moved to Massachusetts. After growing up across three other countries.' },
-    { when: 'Summer 2024', track: 'career', text: 'Solar Panel Sales Assistant, Sunrun' },
-    { when: 'Fall 2024', track: 'life', text: 'Division II swimmer, Assumption University, first year of college' },
-    { when: 'Jun – Dec 2025', track: 'career', text: 'Business Analytics Intern, IPG Photonics' },
-    { when: 'Fall 2025', track: 'life', text: 'Transferred to UMass Lowell (Manning School of Business, as a sophomore)' },
-    { when: 'Dec 2025', track: 'life', text: 'Three Udemy certificates (business intelligence, data storytelling, quantum risk)' },
-    { when: 'Feb – May 2026', track: 'career', text: 'Marketing Intern, 52 Launch' },
-    { when: '2026', track: 'career', text: "Director of Operations, A.I.M., UMass Lowell's AI club" },
-    { when: 'Jun 2026 – present', track: 'career', text: 'Client Representative Intern, Franklin Templeton / Putnam Investments' },
-    { when: '2026', track: 'life', text: 'Bloomberg Market Concepts (Bloomberg certificate)' },
-    { when: 'May 2028', track: 'life', text: 'Graduating. B.S. Business Administration, finance and business analytics' },
-  ] as { when: string; track: 'life' | 'career'; text: string }[],
 }
 
 // Chapter 6 (verbatim)
