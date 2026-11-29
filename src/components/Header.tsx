@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { getLenis, prefersReducedMotion, ScrollTrigger } from '../lib/scroll'
 import { hero } from '../content/copy'
 
-const links: [string, string][] = [['Places', 'places'], ['Work', 'jobs'], ['Certificates', 'certs'], ['Projects', 'projects'], ['School', 'school'], ['Contact', 'contact']]
+const links: [string, string][] = [['Work', 'jobs'], ['Projects', 'projects'], ['Leadership', 'school'], ['Certificates', 'certs'], ['Places', 'places'], ['Skills', 'skills'], ['Contact', 'contact']]
 
 function goTo(id: string) {
   const el = document.getElementById(id)

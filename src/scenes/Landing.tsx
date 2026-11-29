@@ -103,9 +103,6 @@ export default function Landing() {
               <p className="hero-first">{hero.introFirst}</p>
               <div className="screen-extra">
                 <p>{hero.introRest}</p>
-                <ul className="glance" aria-label="Four jobs at a glance">
-                  {hero.jobsGlance.map(([y, c, r]) => (<li key={c}><b>{y}</b> {c} <span>{r}</span></li>))}
-                </ul>
               </div>
             </div>
           </div>
@@ -115,7 +112,6 @@ export default function Landing() {
           <p className="sf-name">{hero.name}</p>
           <p className="sf-first">{hero.introFirst}</p>
           <p className="sf-rest">{hero.introRest}</p>
-          <ul className="glance">{hero.jobsGlance.map(([y, c, r]) => (<li key={c}><b>{y}</b> {c} <span>{r}</span></li>))}</ul>
         </div>
         {popObj && pop && (
           <div className="pop" id="obj-pop" ref={popRef} role="dialog" aria-labelledby="obj-pop-title" tabIndex={-1} style={{ left: pop.left, top: pop.top, bottom: pop.bottom }}>

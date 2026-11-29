@@ -53,7 +53,7 @@ export default function School() {
           </article>
         ))}
       </div>
-      <p className="school-story">{school.story}</p>
+      <p className="school-hobbies">{school.story}</p>
     </section>
   )
 }

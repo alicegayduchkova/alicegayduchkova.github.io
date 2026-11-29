@@ -1,21 +1,15 @@
-// Verbatim from content/copy.md. Add chapters' copy here as they are built.
+// Site text.
 export const hero = {
   wordmark: 'ag.',
   name: 'Alisa Gayduchkova',
-  introFirst: 'Business student at UMass Lowell.',
+  introFirst: 'Finance and business analytics student at UMass Lowell, graduating May 2028. Client Representative Intern at Franklin Templeton / Putnam Investments.',
   introRest:
-    "Since 2024 I've supported a solar sales team, built ticketing systems for a laser manufacturer, helped grow a startup's social media, and now I help financial advisors and investors at Franklin Templeton.",
-  jobsGlance: [
-    ['2024', 'Sunrun', 'Sales support'],
-    ['2025', 'IPG Photonics', 'Business analytics'],
-    ['2026', '52 Launch', 'Marketing'],
-    ['Now', 'Franklin Templeton', 'Client service'],
-  ],
+    "Since 2024 I've supported a solar sales team, built ticketing systems for a laser manufacturer, worked on a startup's social media, and now I help financial advisors and investors at Franklin Templeton.",
   links: { resume: '/resume.pdf', linkedin: 'https://www.linkedin.com/in/alice-gayduchkova', email: 'mailto:alicegayduchkova@gmail.com' },
 }
 export const about = { headline: "New countries, new jobs, new systems. I've learned to figure things out fast." }
 
-// Chapter 1. Listed alphabetically, then Massachusetts, so no place leads the list (CLAUDE.md).
+// Places
 export const places = {
   headline: about.headline,
   lived: ['Russia', 'Kazakhstan', 'Canada'],
@@ -24,56 +18,44 @@ export const places = {
     'I grew up across a few different countries and cultures before my family settled in Massachusetts in 2018. Living in different places taught me to adapt fast, get comfortable with new people, and see things from more than one point of view.',
 }
 
-// Chapter 2. Chronological (copy.md lists newest first). Bullets, dates and places follow resume.pdf, which is more detailed than copy.md.
 const logo = (src: string, alt: string) => ({ src, alt, w: 640, h: 400 })
-export const resume = {
-  summary:
-    'Business Administration student concentrating in Finance and Business Analytics, with experience across client service, sales support, marketing, and business analytics. Currently support financial advisors, shareholders, and beneficiaries with mutual fund accounts at Franklin Templeton / Putnam Investments.',
-}
 export const jobs = {
   title: "Where I've worked",
-  intro: 'Four roles so far, from solar sales to mutual funds. Each one brought me closer to working with clients in finance.',
-  story:
-    'Since 2024 I\u2019ve held four jobs in four different industries: solar, manufacturing, marketing, and now mutual funds. Each time I started out knowing very little, figured it out, and then made it clear for the next person. That last part is why I like working with clients.',
+  intro: 'Four roles so far, newest first.',
   list: [
-    { industry: 'Solar', role: 'Solar Panel Sales Assistant', org: 'Sunrun', logo: logo('/logos/sunrun.webp', 'Sunrun logo'), when: 'Jun 2024 \u2013 Aug 2024', where: 'Worcester, MA',
-      bullets: [
-        'Explained solar products, pricing, and installation processes so customers understood their options.',
-        'Prepared sales documents, proposals, and quotes for new and current clients.',
-        'Supported the sales team in generating leads and following up on customer inquiries.'],
-      tags: ['Solar products', 'Pricing', 'Installation processes', 'Proposals and quotes', 'Lead generation', 'Customer follow-up'] },
-    { industry: 'Manufacturing', role: 'Business Analytics Intern', org: 'IPG Photonics Corporation', logo: logo('/logos/ipg-photonics.webp', 'IPG Photonics logo'), when: 'Jun 2025 \u2013 Dec 2025', where: 'Marlborough, MA',
-      bullets: [
-        'Interviewed staff to write standard operating procedures and built them into the in-house production database.',
-        'Created ticketing systems in Ivanti for Facilities and in Jira for the Diode Assembly department.',
-        'Stacked and validated production-time data on human and manufacturing errors to support a company audit.'],
-      tags: ['Standard operating procedures', 'Production database', 'Ivanti', 'Jira', 'Data validation', 'Company audit'] },
-    { industry: 'Marketing', role: 'Marketing Intern', org: '52 Launch', logo: logo('/logos/52-launch.webp', '52 Launch logo'), when: 'Feb 2026 \u2013 May 2026', where: 'Framingham, MA',
-      bullets: [
-        'Supported cross-functional lead-generation campaigns, working closely with sales to improve outreach.',
-        'Increased social media engagement by introducing short-form video content and interactive polls.',
-        'Analyzed competitor brands to identify trends and gaps, informing content strategy and brand messaging.'],
-      tags: ['Lead generation', 'Sales outreach', 'Short-form video', 'Interactive polls', 'Competitor analysis', 'Brand messaging'] },
     { industry: 'Mutual funds', role: 'Client Representative Intern', org: 'Franklin Templeton / Putnam Investments', logo: logo('/logos/franklin-templeton.webp', 'Franklin Templeton Investments logo'), when: 'Jun 2026 \u2013 Present', where: 'Remote',
       bullets: [
         'Serve as a first point of contact for financial advisors, shareholders, and beneficiaries on inbound calls, building rapport and resolving mutual fund account questions in real time.',
         'Explain purchases, redemptions, exchanges, transfers, share classes, and fees in plain language, within a non-advisory role.',
         'Guide beneficiaries through trust and inheritance paperwork after the loss of a loved one, keeping sensitive conversations calm, patient, and focused on next steps.',
         'Manage back-to-back calls and time-sensitive advisor requests while staying accurate, compliant, and professional.'],
-      tags: ['Inbound calls', 'Mutual fund accounts', 'Purchases and redemptions', 'Exchanges and transfers', 'Share classes and fees', 'Trust and inheritance paperwork'],
       learning: 'how to stay calm and precise when an advisor or client needs an answer right now.' },
+    { industry: 'Marketing', role: 'Marketing Intern', org: '52 Launch', logo: logo('/logos/52-launch.webp', '52 Launch logo'), when: 'Feb 2026 \u2013 May 2026', where: 'Framingham, MA',
+      bullets: [
+        'Worked with sales on lead-generation campaigns.',
+        'Introduced short-form video and interactive polls on social media.',
+        'Analyzed competitor brands to identify trends and gaps, informing content strategy and brand messaging.'] },
+    { industry: 'Manufacturing', role: 'Business Analytics Intern', org: 'IPG Photonics Corporation', logo: logo('/logos/ipg-photonics.webp', 'IPG Photonics logo'), when: 'Jun 2025 \u2013 Dec 2025', where: 'Marlborough, MA',
+      bullets: [
+        'Interviewed staff to write standard operating procedures and built them into the in-house production database.',
+        'Created ticketing systems in Ivanti for Facilities and in Jira for the Diode Assembly department.',
+        'Stacked and validated production-time data on human and manufacturing errors to support a company audit.'] },
+    { industry: 'Solar', role: 'Solar Panel Sales Assistant', org: 'Sunrun', logo: logo('/logos/sunrun.webp', 'Sunrun logo'), when: 'Jun 2024 \u2013 Aug 2024', where: 'Worcester, MA',
+      bullets: [
+        'Explained solar products, pricing, and installation processes so customers understood their options.',
+        'Prepared sales documents, proposals, and quotes for new and current clients.',
+        'Supported the sales team in generating leads and following up on customer inquiries.'] },
   ],
 }
 
 // Chapter 3
 export const certs = {
   title: "What I've learned",
-  intro: "Courses I took on my own, outside class, from markets to quantum computing. Here's what each one covers.",
   list: [
-    { title: 'Bloomberg Market Concepts', issuer: 'Bloomberg', date: '', text: 'A self-paced course built on the Bloomberg Terminal covering economic indicators, currencies, fixed income, and equities, and how each one moves markets.' },
-    { title: 'The Business Intelligence Analyst Course', issuer: 'Udemy', date: 'Dec 2025', text: 'How analysts turn raw company data into reports and dashboards: preparing and cleaning data, working in Excel, querying databases, and building visualizations.' },
-    { title: 'How to Tell a Story with Data', issuer: 'Udemy', date: 'Dec 2025', text: 'Choosing the right chart, cutting the clutter, and building a clear message so the people making decisions see what matters.' },
-    { title: 'The Quantum Computing Risk and Security Masterclass', issuer: 'Udemy', date: 'Dec 2025', text: "What quantum computers are, why they could break today's encryption, and how organizations like banks are preparing for it." },
+    { title: 'Bloomberg Market Concepts', issuer: 'Bloomberg', date: '' },
+    { title: 'The Business Intelligence Analyst Course', issuer: 'Udemy', date: 'Dec 2025' },
+    { title: 'How to Tell a Story with Data', issuer: 'Udemy', date: 'Dec 2025' },
+    { title: 'The Quantum Computing Risk and Security Masterclass', issuer: 'Udemy', date: 'Dec 2025' },
   ],
 }
 
@@ -93,32 +75,31 @@ export const projects = {
   ft: {
     kind: 'Company research, 2026',
     title: 'Franklin Templeton vs. JPMorgan Chase',
-    summary: 'I compared an asset manager that earns most of its revenue from fees on the assets it manages with a diversified bank that also lends and offers wealth management. I looked at products, competitors, revenue and profit trends, and risks.',
+    summary: 'I compared Franklin Templeton, an asset manager that earns most of its revenue from fees on the assets it manages, with JPMorgan Chase, a diversified bank that also lends and offers wealth management.',
     takeaway: 'Fee revenue moves with markets and fund flows, so keeping advisors and their clients invested matters a great deal.',
   },
   horizon: {
     kind: 'Financial planning coursework, 2026',
     title: 'Matching investments to time horizon',
-    summary: 'I sorted financial goals into short, medium, and long term, set savings targets, then revised them after looking at affordability, financing, and retirement needs.',
+    summary: 'An example based on my coursework: how the time until you need money affects where it might go.',
     takeaway: 'Money you need soon calls for stability. Money you need in twenty years can take on more risk for growth.',
   },
 }
 
 // Chapter 5 (verbatim)
 export const school = {
-  title: 'My time at UMass Lowell',
-  intro: "Business administration with concentrations in finance and business analytics, graduating May 2028. Here's where I spend my time outside class.",
-  story:
-    "I spent my first year of college as a Division II swimmer at Assumption University, then transferred to UMass Lowell, where I study business administration with concentrations in finance and business analytics. On my own I've taken courses on markets through Bloomberg, on telling stories with data, and on quantum computing and security. Outside of work and class, I love to sew, work out, and hang out with my friends.",
+  title: 'Education and leadership',
+  intro: "Business administration with concentrations in finance and business analytics, graduating May 2028.",
+  story: 'Outside of work and class, I love to sew, work out, and hang out with my friends.',
   list: [
     { name: 'Manning School of Business', full: 'UMass Lowell', role: 'B.S. Business Administration',
-      courses: 'Financial Portfolio and Analysis, Financial Markets and Institutions, Marketing, Intro to Business Analytics, Business Information Systems, Microeconomics, Statistics' },
+      courses: 'Financial Portfolio and Analysis, Financial Markets and Institutions, Marketing, Intro to Business Analytics, Business Information Systems, Microeconomics, Macroeconomics, Statistics' },
     { name: 'Assumption University', full: 'Worcester, MA', role: 'NCAA Division II Swimming, 2024 – 2025. Transferred to UMass Lowell as a sophomore.',
       courses: 'Principles of Accounting I, Principles of Accounting II' },
   ],
 }
 
-// Chapter 6 (verbatim)
+// Skills and contact
 export const skills = {
   title: 'What I use at work and in class.',
   groups: [

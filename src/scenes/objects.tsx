@@ -17,12 +17,12 @@ export const objects: Obj[] = [
     <circle cx="31" cy="64" r="15" fill="#2F4A63" /><circle cx="89" cy="64" r="15" fill="#2F4A63" />
     <path d="M22 58a11 11 0 0 1 8-5M80 58a11 11 0 0 1 8-5" stroke="#8FB3D1" strokeWidth="3" strokeLinecap="round" fill="none" />
   </>) },
-  { id: 'thread', caption: 'I sew', title: `Sewing`, text: `Outside of work and class, I love to sew. It sits right next to working out and hanging out with my friends.`, depth: 0.6, x: 30, y: 89, mx: 0, my: 0, rot: 8, size: 0.9, art: (<>
+  { id: 'thread', caption: 'I sew', title: `Sewing`, text: `Outside of work and class, I love to sew.`, depth: 0.6, x: 30, y: 89, mx: 0, my: 0, rot: 8, size: 0.9, art: (<>
     <rect x="30" y="20" width="60" height="80" rx="6" fill="#8FBFA9" {...edge} />
     <rect x="22" y="14" width="76" height="14" rx="5" fill="#EDE7E4" {...edge} /><rect x="22" y="94" width="76" height="14" rx="5" fill="#EDE7E4" {...edge} />
     <path d="M34 40H86M34 54H86M34 68H86M34 82H86" {...line} />
   </>) },
-  { id: 'dumbbell', caption: 'Working out', title: `Working out`, text: `Working out is the other thing I make time for outside of work and class, along with sewing and spending time with friends.`, depth: 0.5, x: 8, y: 52, mx: 14, my: 80, rot: 20, size: 1.1, mobile: true, art: (<>
+  { id: 'dumbbell', caption: 'Working out', title: `Working out`, text: `Working out is something I make time for outside of work and class.`, depth: 0.5, x: 8, y: 52, mx: 14, my: 80, rot: 20, size: 1.1, mobile: true, art: (<>
     <rect x="36" y="52" width="48" height="16" fill="#B9B3B0" {...edge} />
     <rect x="16" y="34" width="20" height="52" rx="5" fill={INK} {...edge} /><rect x="84" y="34" width="20" height="52" rx="5" fill={INK} {...edge} />
     <rect x="6" y="42" width="10" height="36" rx="4" fill="#8FBFA9" {...edge} /><rect x="104" y="42" width="10" height="36" rx="4" fill="#8FBFA9" {...edge} />
@@ -58,11 +58,11 @@ export const objects: Obj[] = [
     <rect x="22" y="12" width="12" height="98" fill="#6FA38B" />
     <path d="M44 36H88M44 50H88M44 64H80" {...line} />
   </>) },
-  { id: 'pin', caption: 'Four places I’ve called home', title: `Places I've called home`, text: `Canada, Kazakhstan, Russia, and Massachusetts, where my family settled in 2018. Today home is Shrewsbury, MA.`, depth: 0.95, x: 60, y: 12.5, mx: 50, my: 8, rot: 6, size: 0.85, mobile: true, art: (<>
+  { id: 'pin', caption: 'Four places I’ve called home', title: `Places I've called home`, text: `Russia, Kazakhstan, Canada, and Massachusetts, where my family settled in 2018. Today home is Shrewsbury, MA.`, depth: 0.95, x: 60, y: 12.5, mx: 50, my: 8, rot: 6, size: 0.85, mobile: true, art: (<>
     <path d="M60 106C34 74 28 62 28 46a32 32 0 0 1 64 0c0 16-6 28-32 60Z" fill="#E7B8AE" {...edge} />
     <circle cx="60" cy="46" r="12" fill={INK} />
   </>) },
-  { id: 'franklin', caption: 'Franklin Templeton / Putnam', title: `Franklin Templeton / Putnam Investments`, text: `Client Representative Intern since June 2026, working remotely. I'm a first point of contact for financial advisors, shareholders, and beneficiaries on inbound calls. (Yes, that's Benjamin Franklin on their logo.)`, depth: 0.8, x: 40, y: 13.5, mx: 30, my: 22, rot: -4, size: 1.1, mobile: true, art: (<>
+  { id: 'franklin', caption: 'Franklin Templeton / Putnam', title: `Franklin Templeton / Putnam Investments`, text: `Client Representative Intern since June 2026, working remotely. I'm a first point of contact for financial advisors, shareholders, and beneficiaries on inbound calls.`, depth: 0.8, x: 40, y: 13.5, mx: 30, my: 22, rot: -4, size: 1.1, mobile: true, art: (<>
     {/* banknote-style medallion */}
     <ellipse cx="60" cy="60" rx="46" ry="54" fill="#F4EFE6" {...edge} />
     <ellipse cx="60" cy="60" rx="41" ry="49" fill="none" stroke="#C9BFAE" strokeWidth="2" />
@@ -80,7 +80,7 @@ export const objects: Obj[] = [
     <circle cx="71" cy="50.5" r="1.8" fill={INK} /><path d="M65 43Q71 40 76 42" stroke="#8E6B52" strokeWidth="2" strokeLinecap="round" fill="none" />
     <path d="M79 69Q83 68 82 66" stroke="#B8896B" strokeWidth="2" strokeLinecap="round" fill="none" />
   </>) },
-  { id: 'launch', caption: '52 Launch', title: `52 Launch`, text: `Marketing Intern, Feb–May 2026, in Framingham, MA. I supported lead-generation campaigns, added short-form video and interactive polls to lift social media engagement, and analyzed competitor brands.`, depth: 0.85, x: 70, y: 89, mx: 62, my: 80, rot: 6, size: 1.0, mobile: true, art: (<>
+  { id: 'launch', caption: '52 Launch', title: `52 Launch`, text: `Marketing Intern, Feb–May 2026, in Framingham, MA. I supported lead-generation campaigns, introduced short-form video and interactive polls on social media, and analyzed competitor brands.`, depth: 0.85, x: 70, y: 89, mx: 62, my: 80, rot: 6, size: 1.0, mobile: true, art: (<>
     <rect x="10" y="10" width="100" height="100" rx="14" fill="#0A0A0A" {...edge} />
     <rect x="18" y="18" width="84" height="84" rx="9" fill="none" stroke="#2A2A2A" strokeWidth="2" />
     <text x="60" y="71" textAnchor="middle" fontSize="58" fontWeight="800" fill="#FFFFFF" style={{ fontFamily: 'var(--sans)', letterSpacing: '-0.03em' }}>52</text>
