@@ -10,8 +10,7 @@ export default function School() {
     const ctx = gsap.context(() => {
       const mm = gsap.matchMedia()
       mm.add('(prefers-reduced-motion: no-preference)', () => {
-        gsap.from('.aim-head > *', { opacity: 0, y: 30, stagger: 0.12, ease: 'power2.out', scrollTrigger: { trigger: '.aim', start: 'top 80%', end: 'top 40%', scrub: 0.6 } })
-        gsap.from('.pillar', { opacity: 0, y: 40, stagger: 0.15, ease: 'power2.out', scrollTrigger: { trigger: '.pillars', start: 'top 88%', end: 'top 45%', scrub: 0.6 } })
+        gsap.from('.aim-head > :not(.btn)', { opacity: 0, y: 30, stagger: 0.12, ease: 'power2.out', scrollTrigger: { trigger: '.aim', start: 'top 80%', end: 'top 40%', scrub: 0.6 } })
         gsap.utils.toArray<HTMLElement>('.school-row', el).forEach((r) =>
           gsap.from(r, { opacity: 0, y: 50, ease: 'power2.out', scrollTrigger: { trigger: r, start: 'top 90%', end: 'top 60%', scrub: 0.6 } }))
       })
@@ -29,24 +28,16 @@ export default function School() {
           <p className="aim-full">{aim.full}</p>
           <dl className="aim-facts">
             <div><dt>My role</dt><dd>{aim.role}</dd></div>
-            <div><dt>Since</dt><dd>{aim.since}</dd></div>
-            <div><dt>Club</dt><dd>{aim.founded}</dd></div>
+            <div><dt>Dates</dt><dd>{aim.since}</dd></div>
           </dl>
           <a className="btn" href={aim.link.href} rel="noopener">{aim.link.label}</a>
         </div>
         <div className="aim-body">
-          <p className="aim-mine">{aim.mine}</p>
-          {aim.who.map((t) => <p key={t}>{t}</p>)}
+          <p className="aim-about">{aim.about}</p>
+          <ul className="aim-mine">
+            {aim.mine.map((t) => <li key={t}>{t}</li>)}
+          </ul>
         </div>
-        <ol className="pillars">
-          {aim.pillars.map(([n, k, t, d]) => (
-            <li className="pillar" key={n}>
-              <span className="pillar-n">{n} / {k}</span>
-              <h4>{t}</h4>
-              <p>{d}</p>
-            </li>
-          ))}
-        </ol>
       </article>
       <div className="school-list">
         {school.list.map((s) => (
