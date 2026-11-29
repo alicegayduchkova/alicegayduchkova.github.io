@@ -22,12 +22,6 @@ export const objects: Obj[] = [
     <rect x="22" y="14" width="76" height="14" rx="5" fill="#EDE7E4" {...edge} /><rect x="22" y="94" width="76" height="14" rx="5" fill="#EDE7E4" {...edge} />
     <path d="M34 40H86M34 54H86M34 68H86M34 82H86" {...line} />
   </>) },
-  { id: 'scissors', caption: 'Also sewing', title: `More sewing`, text: `Scissors to go with the thread. I love to sew, and it's one of the things I make time for outside of work and class.`, depth: 0.75, x: 15, y: 64, mx: 0, my: 0, rot: -28, size: 1, art: (<>
-    <path d="M60 64 30 14M60 64 90 14" stroke={P} strokeWidth="14" strokeLinecap="round" />
-    <path d="M60 64 30 14M60 64 90 14" stroke="#B9B3B0" strokeWidth="6" strokeLinecap="round" />
-    <circle cx="42" cy="92" r="14" fill="none" stroke={P} strokeWidth="12" /><circle cx="42" cy="92" r="14" fill="none" stroke="#E7B8AE" strokeWidth="6" />
-    <circle cx="78" cy="92" r="14" fill="none" stroke={P} strokeWidth="12" /><circle cx="78" cy="92" r="14" fill="none" stroke="#E7B8AE" strokeWidth="6" />
-  </>) },
   { id: 'dumbbell', caption: 'Working out', title: `Working out`, text: `Working out is the other thing I make time for outside of work and class, along with sewing and spending time with friends.`, depth: 0.5, x: 8, y: 52, mx: 14, my: 80, rot: 20, size: 1.1, mobile: true, art: (<>
     <rect x="36" y="52" width="48" height="16" fill="#B9B3B0" {...edge} />
     <rect x="16" y="34" width="20" height="52" rx="5" fill={INK} {...edge} /><rect x="84" y="34" width="20" height="52" rx="5" fill={INK} {...edge} />
@@ -37,17 +31,24 @@ export const objects: Obj[] = [
     <path d="M18 18H102V78L90 100H18Z" fill="#F2D77E" {...edge} />
     <path d="M30 38H88M30 52H80M30 66H70" {...line} /><rect x="30" y="76" width="16" height="10" fill="none" stroke={INK} strokeWidth="2" />
   </>) },
-  { id: 'solar', caption: 'Sunrun, 2024', title: `Sunrun, summer 2024`, text: `The first of my four jobs: solar panel sales assistant in Worcester, MA. I explained solar products, pricing, and installation processes so customers understood their options, and prepared proposals and quotes.`, depth: 1.0, x: 79, y: 14, mx: 75, my: 9, rot: 10, size: 1.15, mobile: true, art: (<>
-    <rect x="4" y="22" width="112" height="76" rx="10" fill="#333C62" {...edge} />
-    <svg x="7" y="25" width="106" height="70" viewBox="115 75 410 250" preserveAspectRatio="xMidYMid slice" style={{ overflow: 'hidden', filter: 'none' }}>
-      <image href={`${import.meta.env.BASE_URL}logos/sunrun.webp`} width="640" height="400" />
-    </svg>
+  { id: 'solar', caption: 'Sunrun, 2024', title: `Sunrun, summer 2024`, text: `The first of my four jobs: solar panel sales assistant in Worcester, MA. I explained solar products, pricing, and installation processes so customers understood their options, and prepared proposals and quotes.`, depth: 1.0, x: 79, y: 14, mx: 69, my: 10, rot: 10, size: 1.15, mobile: true, art: (<>
+    <circle cx="88" cy="30" r="17" fill="#F2D77E" {...edge} />
+    <path d="M88 2V6M112 30H117M106 12 110 8M70 12 66 8M106 48 110 52" stroke="#F2D77E" strokeWidth="5" strokeLinecap="round" />
+    <path d="M52 92V108M36 110H68" stroke={P} strokeWidth="11" strokeLinecap="round" />
+    <path d="M52 92V108M36 110H68" stroke="#B9B3B0" strokeWidth="5" strokeLinecap="round" />
+    <path d="M6 94 22 42H92L76 94Z" fill="#2F4A63" {...edge} />
+    <path d="M17 59H87M11 76H81M45 42 29 94M69 42 53 94" stroke="#8FB3D1" strokeWidth="2" />
   </>) },
   { id: 'laser', caption: 'IPG Photonics', title: `IPG Photonics`, text: `Business Analytics Intern, Jun–Dec 2025, in Marlborough, MA, at a laser manufacturer. I interviewed staff to write standard operating procedures and validated production-time data for a company audit.`, depth: 0.8, x: 88, y: 28, mx: 50, my: 22, rot: -8, size: 1.15, mobile: true, art: (<>
-    <rect x="4" y="22" width="112" height="76" rx="10" fill="#10294F" {...edge} />
-    <svg x="7" y="25" width="106" height="70" viewBox="75 55 490 290" preserveAspectRatio="xMidYMid slice" style={{ overflow: 'hidden', filter: 'none' }}>
-      <image href={`${import.meta.env.BASE_URL}logos/ipg-photonics.webp`} width="640" height="400" />
-    </svg>
+    <path d="M28 80V96M56 80V96" stroke={P} strokeWidth="13" strokeLinecap="round" />
+    <path d="M28 80V96M56 80V96" stroke="#B9B3B0" strokeWidth="6" strokeLinecap="round" />
+    <rect x="8" y="94" width="68" height="12" rx="4" fill={INK} {...edge} />
+    <rect x="8" y="40" width="62" height="42" rx="7" fill="#8FBFA9" {...edge} />
+    <rect x="70" y="52" width="13" height="18" rx="2" fill={INK} {...edge} />
+    <circle cx="23" cy="53" r="4" fill="#F2D77E" />
+    <path d="M20 66H56M20 73H46" {...line} />
+    <path d="M85 61H100" stroke={P} strokeWidth="11" strokeLinecap="round" /><path d="M85 61H100" stroke="#E7B8AE" strokeWidth="5" strokeLinecap="round" />
+    <path d="M103 42 107 54 118 50 111 61 119 71 107 68 103 80 99 68 90 73 96 61 90 49 100 54Z" fill="#F2D77E" {...edge} strokeWidth={4} />
   </>) },
   { id: 'ticker', caption: 'Bloomberg Market Concepts', title: `Bloomberg Market Concepts`, text: `A self-paced course built on the Bloomberg Terminal covering economic indicators, currencies, fixed income, and equities, and how each one moves markets.`, depth: 0.65, x: 91, y: 52, mx: 86, my: 80, rot: 7, size: 1.05, mobile: true, art: (<>
     <rect x="12" y="22" width="96" height="70" rx="4" fill={INK} {...edge} />
