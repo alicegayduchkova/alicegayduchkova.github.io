@@ -8,12 +8,11 @@ import Jobs from './chapters/Jobs'
 import Certificates from './chapters/Certificates'
 import { projectParts } from './chapters/Projects'
 import School from './chapters/School'
-import Timeline from './chapters/Timeline'
 import SkillsContact from './chapters/SkillsContact'
 
 // Everything after the landing, in page order.
 const before: ComponentType[] = [Places, Jobs, Certificates]
-const after: ComponentType[] = [School, Timeline, SkillsContact]
+const after: ComponentType[] = [School, SkillsContact]
 const total = before.length + projectParts.length + after.length
 
 const idle = (fn: () => void) => ('requestIdleCallback' in window ? (window as unknown as { requestIdleCallback: (f: () => void, o: object) => void }).requestIdleCallback(fn, { timeout: 120 }) : setTimeout(fn, 30))

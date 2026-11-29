@@ -118,26 +118,6 @@ export const school = {
   ],
 }
 
-export const timeline = {
-  title: 'Working while I study',
-  intro: 'Four roles since 2024, from solar sales support to mutual fund servicing, alongside school.',
-  tracks: { life: 'Life and school', career: 'Career' },
-  // Chronological. Track assignment is mine (copy.md lists them in one flat list).
-  items: [
-    { when: '2018', track: 'life', text: 'Moved to Massachusetts. After growing up across three other countries.' },
-    { when: 'Summer 2024', track: 'career', text: 'Solar Panel Sales Assistant, Sunrun' },
-    { when: 'Fall 2024', track: 'life', text: 'Division II swimmer, Assumption University, first year of college' },
-    { when: 'Jun – Dec 2025', track: 'career', text: 'Business Analytics Intern, IPG Photonics' },
-    { when: 'Fall 2025', track: 'life', text: 'Transferred to UMass Lowell (Manning School of Business, as a sophomore)' },
-    { when: 'Dec 2025', track: 'life', text: 'Three Udemy certificates (business intelligence, data storytelling, quantum risk)' },
-    { when: 'Feb – May 2026', track: 'career', text: 'Marketing Intern, 52 Launch' },
-    { when: '2026', track: 'career', text: "Director of Operations, A.I.M., UMass Lowell's AI club" },
-    { when: 'Jun 2026 – present', track: 'career', text: 'Client Representative Intern, Franklin Templeton / Putnam Investments' },
-    { when: '2026', track: 'life', text: 'Bloomberg Market Concepts (Bloomberg certificate)' },
-    { when: 'May 2028', track: 'life', text: 'Graduating. B.S. Business Administration, finance and business analytics' },
-  ] as { when: string; track: 'life' | 'career'; text: string }[],
-}
-
 // Chapter 6 (verbatim)
 export const skills = {
   title: 'What I use at work and in class.',
