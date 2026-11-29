@@ -1,4 +1,4 @@
-// Alice's coursework write-ups, transcribed from her own documents. Wording and figures follow her text; nothing is added.
+// Coursework data and text.
 // Figures are coursework, not investment advice.
 
 // ---------- ERIE: detailed return data (Term Project Part III.A) ----------
@@ -20,19 +20,16 @@ export const erieData = {
   extremes: 'June was the strongest month and April was the weakest.',
 }
 
-// ---------- Investment goals (Term Project Part IV) ----------
+// ---------- Time horizon: a general example ----------
 export const goals = {
-  also: 'Also on my list: graduating from college, building a successful career in finance, becoming financially independent, building an emergency fund, traveling, and supporting my family when needed.',
   items: [
-    { lane: 'Short term', note: 'Stability', title: 'A reliable used car', when: 'By December 2026',
-      steps: [18000, 20000], text: 'Reliable transportation for school, work, and daily responsibilities. The deadline is close, so the money should stay in a relatively stable savings vehicle rather than be exposed to major stock-market losses.' },
-    { lane: 'Medium term', note: '', title: 'My first home', when: 'In about seven to ten years',
-      steps: [60000, 70000, 90000], text: 'A down payment and related expenses. Massachusetts housing can be expensive, so I look at down payments and closing costs together. This goal is flexible and I could wait.' },
-    { lane: 'Long term', note: 'Growth', title: 'Retirement', when: 'By about age 65',
-      steps: [1000000, 1500000], text: "Starting early gives me more time to benefit from compounding. The right number depends on my lifestyle, earnings, and savings habits, so I would revisit it regularly." },
+    { lane: 'Short term', note: 'Stability', title: 'A used car', when: 'Money needed soon',
+      text: 'With little time to recover from a drop, this money should stay in a relatively stable savings vehicle rather than be exposed to major stock-market losses.' },
+    { lane: 'Medium term', note: '', title: 'A first home', when: 'In about seven to ten years',
+      text: 'The down payment and closing costs need to be planned together. A flexible timeline means the purchase can wait.' },
+    { lane: 'Long term', note: 'Growth', title: 'Retirement', when: 'Decades away',
+      text: 'Starting early gives more time to benefit from compounding. Needs depend on lifestyle, earnings, and savings habits, so the plan should be revisited regularly.' },
   ],
-  stepNotes: ['Started at', 'Revised to'],
-  caveat: 'These are my planning estimates after reading the articles below, not prices or predictions from those articles.',
   articles: [
     ['WSJ: What Happened to the Affordable Car? (The Journal podcast)', 'https://www.wsj.com/podcasts/the-journal/what-happened-to-the-affordable-car/026d542b-8af0-4433-8534-bf90473f886b'],
     ['WSJ: Commercial real estate and interest rates', 'https://www.wsj.com/real-estate/commercial-real-estate-interest-rates-22d04b1b'],
@@ -43,7 +40,7 @@ export const goals = {
   ] as [string, string][],
 }
 
-// ---------- A.I.M. (Alice's own description of her role) ----------
+// ---------- A.I.M. ----------
 export const aim = {
   eyebrow: 'Leadership',
   name: 'A.I.M.',
@@ -52,7 +49,7 @@ export const aim = {
   since: '2026 – Present',
   about: 'A student club where people from all majors build AI projects together.',
   mine: [
-    'Direct, support, guide and mentor the leaders of our 7 committees.',
+    'Direct, support, and mentor the leaders of our 7 committees.',
     'Help committee leaders find new opportunities and connections, and show up to every event.',
   ],
   link: { href: 'https://aimsociety.org', label: 'aimsociety.org' },

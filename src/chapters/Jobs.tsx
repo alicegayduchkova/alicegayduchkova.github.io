@@ -58,10 +58,6 @@ export default function Jobs() {
               </div>
               <ul className="job-bullets">{j.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
               {'learning' in j && j.learning && <p className="learning"><b>What I'm learning:</b> {j.learning}</p>}
-              <div className="job-tags">
-                <p className="tags-label">What I worked with</p>
-                <ul>{j.tags.map((t) => <li key={t}>{t}</li>)}</ul>
-              </div>
             </article>
           ))}
         </div>

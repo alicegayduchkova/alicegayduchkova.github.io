@@ -51,7 +51,7 @@ export default function Erie() {
     tl.from('.takeaway', { opacity: 0, y: 20, duration: 0.6 }, 6.6)
     tl.to({}, { duration: 0.6 })
     return () => restore.forEach((f) => f())
-  }, '+=380%')
+  }, '+=200%')
 
   return (
     <ProjectShell sceneRef={ref} id="erie-h" kind={e.kind} title={e.title} summary={e.summary} takeaway={e.takeaway} source={e.source}
