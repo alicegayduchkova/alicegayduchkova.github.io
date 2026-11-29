@@ -62,7 +62,7 @@ export const objects: Obj[] = [
     <path d="M60 106C34 74 28 62 28 46a32 32 0 0 1 64 0c0 16-6 28-32 60Z" fill="#E7B8AE" {...edge} />
     <circle cx="60" cy="46" r="12" fill={INK} />
   </>) },
-  { id: 'franklin', caption: 'Franklin Templeton / Putnam', title: `Franklin Templeton / Putnam Investments`, text: `Client Representative Intern since June 2026, in Andover, MA. I'm a first point of contact for financial advisors, shareholders, and beneficiaries on inbound calls. (Yes, that's Benjamin Franklin on their logo.)`, depth: 0.8, x: 40, y: 13.5, mx: 30, my: 22, rot: -4, size: 1.1, mobile: true, art: (<>
+  { id: 'franklin', caption: 'Franklin Templeton / Putnam', title: `Franklin Templeton / Putnam Investments`, text: `Client Representative Intern since June 2026, working remotely. I'm a first point of contact for financial advisors, shareholders, and beneficiaries on inbound calls. (Yes, that's Benjamin Franklin on their logo.)`, depth: 0.8, x: 40, y: 13.5, mx: 30, my: 22, rot: -4, size: 1.1, mobile: true, art: (<>
     {/* banknote-style medallion */}
     <ellipse cx="60" cy="60" rx="46" ry="54" fill="#F4EFE6" {...edge} />
     <ellipse cx="60" cy="60" rx="41" ry="49" fill="none" stroke="#C9BFAE" strokeWidth="2" />

@@ -22,5 +22,5 @@ Personal portfolio for Alisa (Alice) Gayduchkova, served at alicegayduchkova.git
 - Text lives in `src/content/copy.ts` (mirrors `content/copy.md`, but job details follow Alice's newer résumé text where it differs) and `src/content/coursework.ts` (her coursework write-ups: ERIE return data, investment goals). Chapters are in `src/chapters/`, the landing scene in `src/scenes/`.
 - `legacy/index.html` is the previous site, kept in the repo only (not deployed).
 - Open TODOs for Alice: certificate images in `public/certs/`, real goal names in the time-horizon scene, a Bloomberg certificate date, and a replacement `public/og.png` if wanted.
-- `public/resume.pdf` is older than the résumé text now on the site (Sunrun bullets, Andover location, summary). Replace it with the current PDF.
+- `public/resume.pdf` lists Franklin Templeton as Remote, matching the site. Its Sunrun entry is worded differently from the site; Alice wants the site's Sunrun bullets kept as they are.
 - Left off the site on purpose: phone number, and the Roth IRA / Fidelity account sentence from the investor write-up.
