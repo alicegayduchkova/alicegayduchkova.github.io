@@ -84,7 +84,7 @@ Takeaway: Money you need soon calls for stability. Money you need in twenty year
 
 ## School — "My time at UMass Lowell"
 Business administration with concentrations in finance and business analytics, graduating May 2028. Here's where I spend my time outside class.
-- A.I.M. — Artificial Intelligence Multidisciplinary Society — Director of Operations. UMass Lowell's AI club, where students from every major work together on real AI projects. I help run the club's operations. (aimsociety.org)
+- A.I.M. — Artificial Intelligence Multidisciplinary Society — Director of Operations. UMass Lowell. A student club where people from all majors build AI projects together. Direct, support, guide and mentor the leaders of our 7 committees. Help committee leaders find new opportunities and connections, and show up to every event. (aimsociety.org)
 - Manning School of Business, B.S. Business Administration. Courses: Financial Portfolio and Analysis, Financial Markets and Institutions, Marketing, Business Analytics, Business Information Systems, Statistics, Microeconomics
 - Assumption University, NCAA Division II Swimming, 2024 – 2025. Courses: Principles of Accounting I, Principles of Accounting II
 
