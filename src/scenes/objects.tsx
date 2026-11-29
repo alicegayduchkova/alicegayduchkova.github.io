@@ -38,14 +38,16 @@ export const objects: Obj[] = [
     <path d="M30 38H88M30 52H80M30 66H70" {...line} /><rect x="30" y="76" width="16" height="10" fill="none" stroke={INK} strokeWidth="2" />
   </>) },
   { id: 'solar', caption: 'Sunrun, 2024', title: `Sunrun, summer 2024`, text: `The first of my four jobs: solar panel sales assistant in Worcester, MA. I explained solar products, pricing, and installation processes so customers understood their options, and prepared proposals and quotes.`, depth: 1.0, x: 79, y: 14, mx: 75, my: 9, rot: 10, size: 1.15, mobile: true, art: (<>
-    <path d="M22 98 34 22H98L86 98Z" fill="#2F4A63" {...edge} />
-    <path d="M28 60H92M63 22 55 98M44 22 38 98M82 22 72 98" stroke="#8FB3D1" strokeWidth="2" />
+    <rect x="4" y="22" width="112" height="76" rx="10" fill="#333C62" {...edge} />
+    <svg x="7" y="25" width="106" height="70" viewBox="115 75 410 250" preserveAspectRatio="xMidYMid slice" style={{ overflow: 'hidden', filter: 'none' }}>
+      <image href={`${import.meta.env.BASE_URL}logos/sunrun.webp`} width="640" height="400" />
+    </svg>
   </>) },
-  { id: 'laser', caption: 'IPG Photonics', title: `IPG Photonics`, text: `Business Analytics Intern, Jun–Dec 2025, in Marlborough, MA, at a laser manufacturer. I interviewed staff to write standard operating procedures and validated production-time data for a company audit.`, depth: 0.8, x: 88, y: 28, mx: 0, my: 0, rot: -8, size: 1.0, art: (<>
-    <rect x="14" y="40" width="56" height="40" rx="5" fill="#C9CFCC" {...edge} />
-    <rect x="70" y="52" width="14" height="16" fill={INK} {...edge} />
-    <path d="M84 60H112" stroke="#E7B8AE" strokeWidth="5" strokeLinecap="round" /><path d="M84 60H112" stroke="#fff" strokeWidth="1.5" />
-    <path d="M24 52H58M24 62H58M24 72H58" {...line} />
+  { id: 'laser', caption: 'IPG Photonics', title: `IPG Photonics`, text: `Business Analytics Intern, Jun–Dec 2025, in Marlborough, MA, at a laser manufacturer. I interviewed staff to write standard operating procedures and validated production-time data for a company audit.`, depth: 0.8, x: 88, y: 28, mx: 50, my: 22, rot: -8, size: 1.15, mobile: true, art: (<>
+    <rect x="4" y="22" width="112" height="76" rx="10" fill="#10294F" {...edge} />
+    <svg x="7" y="25" width="106" height="70" viewBox="75 55 490 290" preserveAspectRatio="xMidYMid slice" style={{ overflow: 'hidden', filter: 'none' }}>
+      <image href={`${import.meta.env.BASE_URL}logos/ipg-photonics.webp`} width="640" height="400" />
+    </svg>
   </>) },
   { id: 'ticker', caption: 'Bloomberg Market Concepts', title: `Bloomberg Market Concepts`, text: `A self-paced course built on the Bloomberg Terminal covering economic indicators, currencies, fixed income, and equities, and how each one moves markets.`, depth: 0.65, x: 91, y: 52, mx: 86, my: 80, rot: 7, size: 1.05, mobile: true, art: (<>
     <rect x="12" y="22" width="96" height="70" rx="4" fill={INK} {...edge} />
